@@ -1,0 +1,24 @@
+# personal files, never pushed
+local/
+CLAUDE.local.md
+# secrets
+.env
+.databrickscfg
+profiles.yml
+*.pem
+# generated
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.databricks/
+data/large/
+spark-warehouse/
+metastore_db/
+derby.log
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+airflow/logs/
+.DS_Store
+.venv-dbt/

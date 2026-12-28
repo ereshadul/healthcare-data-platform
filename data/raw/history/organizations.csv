@@ -1,0 +1,16 @@
+id,name,county,type
+F00,Pecan Creek Travis Hospital,Travis,hospital
+F01,Pecan Creek Williamson Hospital,Williamson,hospital
+F02,Pecan Creek Hays Hospital,Hays,hospital
+F03,Pecan Creek Bell Hospital,Bell,hospital
+F04,Pecan Creek McLennan Hospital,McLennan,hospital
+F05,Pecan Creek Bastrop Clinic,Bastrop,clinic
+F06,Pecan Creek Burnet Clinic,Burnet,clinic
+F07,Pecan Creek Caldwell Clinic,Caldwell,clinic
+F08,Pecan Creek Comal Clinic,Comal,clinic
+F09,Pecan Creek Coryell Clinic,Coryell,clinic
+F10,Pecan Creek Falls Clinic,Falls,clinic
+F11,Pecan Creek Fayette Urgent Care,Fayette,urgent care
+F12,Pecan Creek Gillespie Urgent Care,Gillespie,urgent care
+F13,Pecan Creek Guadalupe Urgent Care,Guadalupe,urgent care
+F14,Pecan Creek Hill Urgent Care,Hill,urgent care

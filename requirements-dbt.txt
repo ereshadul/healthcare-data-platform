@@ -1,0 +1,2 @@
+# Install in its own environment: .venv-dbt
+dbt-databricks>=1.10,<2

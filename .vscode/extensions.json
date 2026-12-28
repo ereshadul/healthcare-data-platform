@@ -1,0 +1,12 @@
+{
+  "recommendations": [
+    "anthropic.claude-code",
+    "databricks.databricks",
+    "ms-python.python",
+    "ms-toolsai.jupyter",
+    "innoverio.vscode-dbt-power-user",
+    "github.vscode-pull-request-github",
+    "github.vscode-github-actions",
+    "ms-azuretools.vscode-docker"
+  ]
+}
