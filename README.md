@@ -4,7 +4,7 @@ A data platform that turns raw hospital records into trusted tables for research
 
 > **About the data:** Pecan Creek Health System is fictional and every record is synthetic. No real patient information is used.
 
-**Status:** in progress. Work is tracked in this repository's issues and project board.
+**Status:** in progress. Work is tracked in this repository's issues.
 
 ## The problem
 
